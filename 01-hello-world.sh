@@ -1,3 +1,3 @@
 #!/bin/bash
-echo "Hello World!"
-
+#my first shell script
+echo "Luck"
