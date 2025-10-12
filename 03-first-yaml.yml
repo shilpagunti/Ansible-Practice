@@ -13,7 +13,31 @@
       City: "HYD"
       PIN: 500060
       Type: perm
-      
+  skills: 
+  - java
+  - devops
+  - cloud
+
+- name: "Shilpa"
+  dob: "01-01-01"
+  age: 20
+  addresses: 
+    - doorNo: 4-11
+      street: "DSNR"
+      City: "HYD"
+      PIN: 500060
+      Type: current
+
+    - doorNo: 4-11
+      street: "DSNR"
+      City: "HYD"
+      PIN: 500060
+      Type: perm
+  skills: 
+  - java
+  - devops
+  - cloud
+
 
 
 
