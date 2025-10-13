@@ -1,0 +1,12 @@
+- name: variables from prompt
+  hosts: local
+  connection: local
+  vars_prompt:
+    - name: prompt
+      prompt: what is your username?
+      private: false
+  tasks:
+  - name: print crdentials
+    ansible.builtin.debug:
+      msg: "user name is: {{ user name}}"
+  
