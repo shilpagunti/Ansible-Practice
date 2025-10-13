@@ -1,0 +1,4 @@
+- name: play level variables
+  hosts: local
+  connection: local
+  
