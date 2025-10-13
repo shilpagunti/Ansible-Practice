@@ -2,14 +2,14 @@
   hosts: local
   connection: local
   vars_prompt:
-    - name: prompt
+    - name: username
       prompt: what is your username?
       private: false
-    - name: prompt
+    - name: password
       prompt: what is your password?
       private: false
   tasks:
   - name: print crdentials
     ansible.builtin.debug:
-      msg: "user name is: {{ username}}, Password is: {{ password }}"
+      msg: "user name is: {{ username }}, Password is: {{ password }}"
   
