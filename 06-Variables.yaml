@@ -2,9 +2,9 @@
   hosts: local
   connection: local
   vars:
-    course: Ansible
-    Duration: 10hrs
-    Trainer: SK
+    COURSE: Ansible
+    DURATION: 10hrs
+    TRAINER: SK
   tasks:
   - name: print the course info
     ansible.builtin.debug:
